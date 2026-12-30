@@ -9,32 +9,29 @@
 
 ## Software that fits the business
 
-**farada** is an independent technology brand and flexible specialist team building custom digital solutions. We help businesses turn real needs into usable, maintainable software — from discovery and design through development, deployment and long-term support.
+**farada** is an independent technology brand and flexible team of specialists building custom digital solutions. We help businesses turn real needs into usable, maintainable software — from discovery and design through development, deployment and long-term support.
 
 We bring together engineering, user experience, visual identity and infrastructure rather than treating them as separate deliverables.
 
-## What we build
+## Capabilities
 
-| Digital products | Design & growth |
-| :--- | :--- |
-| Custom websites and e-commerce platforms | UI/UX and visual identity |
-| Business software, CMS and management systems | Responsive and accessible experiences |
-| Mobile, desktop and interactive 3D applications | SEO, AEO and GEO |
-| Integrations, automation and intelligent features | Performance, security and technical consulting |
+<p align="center"><img src="assets/services.svg" alt="Six service areas: web, business systems, mobile and desktop apps, UI/UX and brand, digital visibility, integrations and automation" width="100%"></p>
+
+We build custom websites and commerce platforms, tailored business software and management systems, mobile and desktop applications, interactive 3D experiences and integrations. We pair UI/UX, brand design, responsive interfaces, SEO/AEO/GEO and performance optimization with the engineering work.
 
 Delivery can include deployment, DNS, SSL, IIS, database configuration and ongoing maintenance, with scope tailored to each project.
 
-## Engineering
+## Technology & architecture
 
-Our technology choices follow the requirements, not a fixed template.
+<p align="center"><img src="assets/stack.svg" alt="Selected technology marks across backend, frontend, interactive development and infrastructure" width="100%"></p>
 
-| Domain | Technologies |
-| :--- | :--- |
-| Backend | C# · .NET 10 · ASP.NET Core · MVC · EF Core · LINQ · ADO.NET · REST APIs · Node.js |
-| Frontend | TypeScript · JavaScript · React · Next.js · HTML5 · CSS3 · Tailwind CSS · Vite |
-| Data | SQL Server · MySQL · relational database design |
-| Native & interactive | WPF · .NET MAUI · Lua · Three.js · React Three Fiber · Blender · glTF |
-| Delivery | Git · GitHub · GitHub Actions · Docker · PowerShell · Windows Server · IIS · CI/CD |
+- **Backend:** C# · .NET 10 · ASP.NET Core MVC · EF Core · LINQ · ADO.NET · REST APIs · Node.js
+- **Frontend:** TypeScript · JavaScript · React · Next.js · HTML5 · CSS3 · Tailwind CSS · Vite
+- **Data:** SQL Server · MySQL · relational database design
+- **Native & interactive:** WPF · .NET MAUI · Lua · Three.js · React Three Fiber · Blender · glTF
+- **Delivery:** Git · GitHub · GitHub Actions · Docker · PowerShell · Windows Server · IIS · CI/CD
+
+<p align="center"><img src="assets/architecture.svg" alt="Conceptual system design, application, data and infrastructure with cross-cutting security and quality" width="100%"></p>
 
 **Architecture** — Clean Architecture, layered architecture, SOLID, dependency injection, service layers, repositories and unit of work where appropriate.
 
@@ -61,16 +58,14 @@ The focus is preserving literary heritage while improving accessibility, mobile 
 
 **[Explore Farada Divan](https://faradadivan.ir)**
 
-## From idea to delivery
+## How we work
 
 <p align="center"><img src="assets/pipeline.svg" width="100%" alt="Discover, scope, design, build, verify, deploy, support"></p>
 
-| Stage | Outcome |
-| :--- | :--- |
-| Discovery & scope | Shared understanding of users, business goals, requirements and constraints |
-| Design & architecture | UX flows, visual design, data and system structure |
-| Build & verify | Working software, integration and quality validation |
-| Deploy & support | Production delivery, documentation and maintenance as agreed |
+1. **Discover and scope:** clarify users, business goals, priorities and constraints.
+2. **Design:** plan UX, visual identity, data structures and architecture.
+3. **Build and verify:** implement and integrate features; review quality, security and performance.
+4. **Deploy and support:** release to production, document and maintain according to the agreement.
 
 ## People & principles
 
@@ -81,6 +76,8 @@ We value clarity, ownership, thoughtful detail, continuous learning, practical i
 Our next steps include improving Divan, exploring new independent products, interactive web experiences and potential open-source tools. These are directions, not announced release commitments.
 
 ## Connect
+
+<p align="center"><img src="assets/contact.svg" alt="Let’s build what matters — Farada" width="100%"></p>
 
 [farada.ir](https://farada.ir) · [Instagram](https://instagram.com/faradahq) · [YouTube](https://www.youtube.com/@FaradaHQ) · [Telegram channel](https://t.me/FaradaHQ) · [Support](https://t.me/FaradaSupport) · [Email](mailto:contact.faradahq@gmail.com)
 
