@@ -21,6 +21,12 @@ We build custom websites and commerce platforms, tailored business software and 
 
 Delivery can include deployment, DNS, SSL, IIS, database configuration and ongoing maintenance, with scope tailored to each project.
 
+## Digital experience
+
+<p align="center"><img src="assets/experience.svg" alt="Digital experience" width="100%"></p>
+
+Interface design, visual identity and interactive 3D are grounded in user needs, accessibility, clarity and performance.
+
 ## Technology & architecture
 
 <p align="center"><img src="assets/stack.svg" alt="Selected technology marks across backend, frontend, interactive development and infrastructure" width="100%"></p>
@@ -32,6 +38,8 @@ Delivery can include deployment, DNS, SSL, IIS, database configuration and ongoi
 - **Delivery:** Git · GitHub · GitHub Actions · Docker · PowerShell · Windows Server · IIS · CI/CD
 
 <p align="center"><img src="assets/architecture.svg" alt="Conceptual system design, application, data and infrastructure with cross-cutting security and quality" width="100%"></p>
+
+<p align="center"><img src="assets/principles.svg" alt="Engineering principles" width="100%"></p>
 
 **Architecture** — Clean Architecture, layered architecture, SOLID, dependency injection, service layers, repositories and unit of work where appropriate.
 
@@ -67,13 +75,17 @@ The focus is preserving literary heritage while improving accessibility, mobile 
 3. **Build and verify:** implement and integrate features; review quality, security and performance.
 4. **Deploy and support:** release to production, document and maintain according to the agreement.
 
-## People & principles
+## Delivery & infrastructure
 
-**[Hamidreza Qeisary](https://github.com/HamidrezaQeisary)** — Founder & Senior Developer. Leads technical strategy, architecture, product development and engineering quality.
+<p align="center"><img src="assets/delivery.svg" alt="Delivery lifecycle" width="100%"></p>
 
-We value clarity, ownership, thoughtful detail, continuous learning, practical innovation and software that remains maintainable as businesses evolve. We welcome conversations with specialists and collaborators across engineering and design.
+Version control, development and test environments, deployment and maintenance are planned around each project's architecture and operational needs.
 
-Our next steps include improving Divan, exploring new independent products, interactive web experiences and potential open-source tools. These are directions, not announced release commitments.
+## Product direction
+
+<p align="center"><img src="assets/vision.svg" alt="Cultural heritage and digital innovation" width="100%"></p>
+
+We explore independent products, interactive web experiences and open-source tools where they solve meaningful problems. Our focus is maintainable engineering and purposeful design, not speculative release promises.
 
 ## Connect
 
